@@ -31,7 +31,8 @@
                 ▾</a>
             <div class="mobile-dropdown-container" id="mobile-drop-edition-container">
                 <a href="../2025/index.html"> 2025 (Edition 1) </a>
-                <a href="../index.html"> 2026 (Edition 2) </a>
+                <a href="../2026/index.html"> 2026 (Edition 2) </a>
+                <a href="../index.html"> 2027 (Edition 3) </a>
             </div>
 
             <a href="javascript:void(0);" class="mobile-dropdown-btn"
@@ -39,13 +40,18 @@
             <div class="mobile-dropdown-container" id="mobile-drop-schedule-container">
                 <a href="./schedule.html#day-1" onclick="goToCard(0)">Day 1</a>
                 <a href="./schedule.html#day-2" onclick="goToCard(1)">Day 2</a>
-                <a href="./PranNathLecture.html">Pran Nath's Lecture</a>
-                <a href="./Andrei.html">Andrei Linde's Lecture</a>
-                <a href="./GerardHooftLecture.html">Gerardus 't Hooft's Lecture</a>
-                <a href="./RobertWaldLecture.html">Robert Wald's Lecture</a>
-                <a href="./kistryn.html">Stanisław Kistryn's Lecture</a>
-                <a href="./Skibinski.html">Roman Skibinski's Lecture</a>
-                <a href="./Kievsky.html">Alejandro Kievsky's Lecture</a>
+                <a href="./StephenShenker.html">Stephen Shenker's Lecture</a>
+                <a href="./AditiSenDe.html">Aditi Sen De's Lecture</a>
+                <a href="./SumathiRao.html">Sumathi Rao's Lecture</a>
+                <a href="./ChristopheGrojean.html">Christophe Grojean's Lecture</a>
+                <a href="./JeffHarvey.html">Jeff Harvey's Lecture</a>
+                <a href="./RaphaelBousso.html">Raphael Bousso's Lecture</a>
+                <a href="./RamaGovindarajan.html">Rama Govindarajan's Lecture</a>
+                <a href="./SrubabatiGoswami.html">Srubabati Goswami's Lecture</a>
+                <a href="./SriramRamaswamy.html">Sriram Ramaswamy's Lecture</a>
+                <a href="./YangHuiHe.html">Yang-Hui He's Lecture</a>
+                <a href="./BobbyAcharya.html">Bobby Samir Acharya's Lecture</a>
+                <a href="./NathanSeiberg.html">Nathan Seiberg's Lecture</a>
             </div>
             <a href="./attendees.html">Attendees</a>
             <a href="./regForm.html">Register</a>
@@ -67,7 +73,8 @@
                 <div class="dropbtn">Editions ▾</div>
                 <div class="dropdown-content">
                     <a href="../2025/index.html"> 2025 (Edition 1) </a>
-                    <a href="../index.html"> 2026 (Edition 2) </a>
+                    <a href="../2026/index.html"> 2026 (Edition 2) </a>
+                    <a href="../index.html"> 2027 (Edition 3) </a>
                 </div>
             </div>
 
@@ -76,13 +83,18 @@
                 <div class="dropdown-content">
                     <a href="./schedule.html#day-1" onclick="goToCard(0)">Day 1</a>
                     <a href="./schedule.html#day-2" onclick="goToCard(1)">Day 2</a>
-                    <a href="./PranNathLecture.html">Pran Nath's Lecture</a>
-                    <a href="./Andrei.html">Andrei Linde's Lecture</a>
-                    <a href="./GerardHooftLecture.html">Gerardus 't Hooft's Lecture</a>
-                    <a href="./RobertWaldLecture.html">Robert Wald's Lecture</a>
-                    <a href="./kistryn.html">Stanisław Kistryn's Lecture</a>
-                    <a href="./Skibinski.html">Roman Skibinski's Lecture</a>
-                    <a href="./Kievsky.html">Alejandro Kievsky's Lecture</a>
+                    <a href="./StephenShenker.html">Stephen Shenker's Lecture</a>
+                    <a href="./AditiSenDe.html">Aditi Sen De's Lecture</a>
+                    <a href="./SumathiRao.html">Sumathi Rao's Lecture</a>
+                    <a href="./ChristopheGrojean.html">Christophe Grojean's Lecture</a>
+                    <a href="./JeffHarvey.html">Jeff Harvey's Lecture</a>
+                    <a href="./RaphaelBousso.html">Raphael Bousso's Lecture</a>
+                    <a href="./RamaGovindarajan.html">Rama Govindarajan's Lecture</a>
+                    <a href="./SrubabatiGoswami.html">Srubabati Goswami's Lecture</a>
+                    <a href="./SriramRamaswamy.html">Sriram Ramaswamy's Lecture</a>
+                    <a href="./YangHuiHe.html">Yang-Hui He's Lecture</a>
+                    <a href="./BobbyAcharya.html">Bobby Samir Acharya's Lecture</a>
+                    <a href="./NathanSeiberg.html">Nathan Seiberg's Lecture</a>
                 </div>
             </div>
 
@@ -192,7 +204,7 @@
         // Fetch and populate table from Google Sheets
         async function loadParticipants() {
             const spreadsheetId = '1Mj9umsd-U_GgM2eeA1lodPRG999AkykiiPhRxODz-_0';
-            const rangeName = 'A172:H'; // Adjust the range to match your data
+            const rangeName = 'A370:H'; // 2027 rows start after row 369 (end of 2026)
             const apiKey = 'AIzaSyBBJrEbbMahFEH_7tb5qVCMxWcxGSTxLg4'; // Replace with your actual API key
             const url = `https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}/values/${rangeName}?key=${apiKey}`;
 
@@ -203,7 +215,8 @@
                 console.log('Data loaded:', data);
 
                 if (!data.values) {
-                    console.error('No data found.');
+                    console.log('No 2027 participants registered yet.');
+                    updateStats();
                     return;
                 }
 
@@ -212,18 +225,25 @@
 
                 data.values.forEach(row => {
                     const [date, name, email, position, institute, source, comments] = row;
+                    if (!name && !position && !institute) {
+                        return;
+                    }
+
                     const participantRole = position ? position.toLowerCase() : 'other';
 
                     const tr = document.createElement('tr');
                     tr.setAttribute('data-role', participantRole);
 
-                    tr.innerHTML = `
-                        <td>${name || 'Unknown'}</td>
-                        <td>${position || 'Unknown'}</td>
-                        <td>${institute || 'Unknown'}</td>
-                    `;
+                    const nameTd = document.createElement('td');
+                    nameTd.textContent = name || 'Unknown';
+                    const positionTd = document.createElement('td');
+                    positionTd.textContent = position || 'Unknown';
+                    const instituteTd = document.createElement('td');
+                    instituteTd.textContent = institute || 'Unknown';
 
-                    // <td>${domain || 'Not Specified'}</td>
+                    tr.appendChild(nameTd);
+                    tr.appendChild(positionTd);
+                    tr.appendChild(instituteTd);
 
                     tableBody.appendChild(tr);
                 });

@@ -208,12 +208,11 @@ body {
         }
 
         .Witten img {
-/*            width: max(35vw, 300px);*/ /*old*/
-            width: 100%; /*expt*/
-/*            border-radius: 5%;*/
-/*            margin-left: 10kiiiii889px;*/
-            /*display: block;*/
-            /*border:1px solid #A0A0A0;*/
+            height: 40vh;
+            width: auto !important;
+            max-width: 100%;
+            object-fit: cover;
+            object-position: center 20%;
         }
 
         #author-name {
