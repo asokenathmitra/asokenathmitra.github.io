@@ -1,0 +1,448 @@
+<!-- BASE FILE PATH -->
+<!-- <base href="file:///run/media/shivam/DataDrive/IIT%20Roorkee/Aalok%20misra/Website/" /> -->
+<base href="{{site.baseurl}}" />
+<!-- BASE FILE PATH -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="google-site-verification" content="RRDycooxGDNvHkUk-RWE5Uu1swXVb-eHxQMmh3c1gWA" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A. N. Mitra Memorial Meeting and Lecture</title>
+    <link rel="stylesheet" href="./static/css/navbar.css">
+    <link rel="stylesheet" href="./static/css/index.css">
+    <link rel="stylesheet" href="./static/css/footer.css">
+    <script src="./static/js/navbarScript.js"></script>
+</head>
+
+<body>
+    <div class="bg-color-layer"></div>
+    <div class="background"></div>
+
+    <!-- Navbar -->
+    <div class="mobile-topnav">
+        <b class="mobile-nav-header">&nbsp;</b>
+        <div id="mobile-myLinks">
+            <a href="./index.html">Home</a>
+            <a href="./templates/about.html">Prof. A. N. Mitra</a>
+            <!-- <a href="../2025/index.html">2025</a> -->
+
+            <a href="javascript:void(0);" class="mobile-dropdown-btn" onclick="mobile_dropdown_edition_click()">Editions
+                ▾</a>
+            <div class="mobile-dropdown-container" id="mobile-drop-edition-container">
+                <a href="../2025/index.html"> 2025 (Edition 1) </a>
+                <a href="./index.html"> 2026 (Edition 2) </a>
+                <a href="../index.html"> 2027 (Edition 3) </a>
+            </div>
+
+            <a href="javascript:void(0);" class="mobile-dropdown-btn"
+                onclick="mobile_dropdown_schedule_click()">Schedule ▾</a>
+            <div class="mobile-dropdown-container" id="mobile-drop-schedule-container">
+                <a href="./templates/schedule.html#day-1" onclick="goToCard(0)">Day 1</a>
+                <a href="./templates/schedule.html#day-2" onclick="goToCard(1)">Day 2</a>
+                <a href="./templates/PranNathLecture.html">Pran Nath's Lecture</a>
+                <a href="./templates/Andrei.html">Andrei Linde's Lecture</a>
+                <a href="./templates/GerardHooftLecture.html">Gerardus 't Hooft's Lecture</a>
+                <a href="./templates/RobertWaldLecture.html">Robert Wald's Lecture</a>
+                <a href="./templates/kistryn.html">Stanisław Kistryn's Lecture</a>
+                <a href="./templates/Skibinski.html">Roman Skibinski's Lecture</a>
+                <a href="./templates/Kievsky.html">Alejandro Kievsky's Lecture</a>
+            </div>
+            <a href="./templates/attendees.html">Attendees</a>
+            <a href="./templates/regForm.html">Register</a>
+        </div>
+        <a href="javascript:void(0);" class="mobile-icon" onclick="mobileHamBurgerToggle()">Menu</a>
+    </div>
+
+    <nav class="navbar">
+
+        <div class="nav-links">
+            <a href="./index.html" class="nav-item">Home</a>
+            <a href="./templates/about.html" class="nav-item">Prof. A. N. Mitra</a>
+
+        </div>
+        <!--<div class="logo">Logo</div> -->
+        <div class="nav-right">
+
+            <div class="dropdown">
+                <div class="dropbtn">Editions ▾</div>
+                <div class="dropdown-content">
+                    <a href="../2025/index.html"> 2025 (Edition 1) </a>
+                    <a href="./index.html"> 2026 (Edition 2) </a>
+                    <a href="../index.html"> 2027 (Edition 3) </a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <div class="dropbtn">Schedule ▾</div>
+                <div class="dropdown-content">
+                    <a href="./templates/schedule.html#day-1" onclick="goToCard(0)">Day 1</a>
+                    <a href="./templates/schedule.html#day-2" onclick="goToCard(1)">Day 2</a>
+                    <a href="./templates/PranNathLecture.html">Pran Nath's Lecture</a>
+                    <a href="./templates/Andrei.html">Andrei Linde's Lecture</a>
+                    <a href="./templates/GerardHooftLecture.html">Gerardus 't Hooft's Lecture</a>
+                    <a href="./templates/RobertWaldLecture.html">Robert Wald's Lecture</a>
+                    <a href="./templates/kistryn.html">Stanisław Kistryn's Lecture</a>
+                    <a href="./templates/Skibinski.html">Roman Skibinski's Lecture</a>
+                    <a href="./templates/Kievsky.html">Alejandro Kievsky's Lecture</a>
+                </div>
+            </div>
+            <a href="./templates/attendees.html" class="nav-item">Attendees</a>
+            <a href="./templates/regForm.html"> <button class="register-btn">Register</button></a>
+        </div>
+    </nav>
+
+
+    <div class="master-container" style="margin-top: calc(1.75*((0.9rem + 0.28vw) + 2.9vh + 2.9vh));"></div>
+    <!-- <div style="padding-top: 60px;"></div> -->
+
+    <div class="hero anmitra-desktop" id="anmitra-desktop">
+        <!-- <div class="hero-image"> -->
+        <!-- <img src="{% static 'images/anmitra2.png' %}" alt="Prof. A. N. Mitra"> -->
+        <!-- <img src="/anmitra.png"  -->
+        <!-- </div> -->
+        <!-- <div class="circle">
+            <img src="{% static 'images/anmitra.png' %}" alt="Prof. A. N. Mitra">
+        </div> -->
+        <div class="biggerContainer-desktop">
+            <!-- <div style="width: 40vw;">
+                <img src="{% static 'images/anmitra.png' %}" alt="Prof. A. N. Mitra">
+            </div> -->
+
+            <!--<div id="fillerbox">
+            </div>-->
+
+            <div class="hero-text" id="anmitra-text-desktop">
+                <!--<div style="height: 4vw; aspect-ratio: 1;"></div>-->
+                <h1 id="anmitra-header-desktop">2026 A. N. Mitra Memorial <br> Lecture Series</h1>
+                <!-- <h1>Asoke Nath Mitra <br>Memorial Meeting and Lecture</h1> -->
+                <!--<div style="height: 1.5vw;"></div>-->
+
+                <p id="about-anmseries-desktop">In the loving memory of and as a tribute to the life and work of Prof.
+                    Asoke Nath Mitra, we are organizing the second memorial lecture series. Prof. Mitra's
+                    contributions to the field of High Energy and Nuclear Physics are recognised widely around the world
+                    and have inspired many generations of physicists.</p>
+
+                <!--<div style="height: 3.5vw;"></div>-->
+                <!-- <p id="date-event">April 14-15, 2025</p> -->
+                <div class="date-and-buttons-desktop">
+                    <p id="date-event-desktop">April 14<sup>th</sup>-15<sup>th</sup>, 2026</p>
+                    <div style="width: 10vw;; display: inline-flex;"></div>
+                    <div class="buttons">
+                        <!-- <a href="./templates/schedule.html" class="type2">Meeting</a> -->
+                        <a href="./index.html#lecture-cards" class="type2" id="lecture-button">Lectures</a>
+                    </div>
+                </div>
+                <!--<div style="height: 2vw;"></div>-->
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="hero anmitra-mobile">
+        <!-- <div class="hero-image"> -->
+        <!-- <img src="{% static 'images/anmitra2.png' %}" alt="Prof. A. N. Mitra"> -->
+        <!-- <img src="/anmitra.png"  -->
+        <!-- </div> -->
+        <!-- <div class="circle">
+            <img src="{% static 'images/anmitra.png' %}" alt="Prof. A. N. Mitra">
+        </div> -->
+        <div class="biggerContainer-mobile">
+            <!-- <div style="width: 40vw;">
+                <img src="{% static 'images/anmitra.png' %}" alt="Prof. A. N. Mitra">
+            </div> -->
+
+            <div id="fillerbox-mobile">
+                <!-- &nbsp; -->
+            </div>
+
+            <div class="hero-text">
+                <div style="height: 4vw; aspect-ratio: 1;"></div>
+                <h1>2026 A. N. Mitra Memorial <br> Lecture Series</h1>
+                <!-- <h1>Asoke Nath Mitra <br>Memorial Meeting and Lecture</h1> -->
+                <div style="height: 1.5vw;"></div>
+
+                <p id="about-anmseries-mobile">In the loving memory of and as a tribute to the life and work of Prof.
+                    Asoke Nath Mitra, we are organizing the second memorial lecture series. Prof. Mitra's
+                    contributions to the field of High Energy and Nuclear Physics are recognised widely around the world
+                    and have inspired many generations of physicists.</p>
+
+                <div style="height: 3.5vw;"></div>
+                <!-- <p id="date-event">April 14-15, 2025</p> -->
+                <p id="date-event-mobile">April 14<sup>th</sup>-15<sup>th</sup>, 2026</p>
+                <div style="width: 10vw;; display: inline-flex;"></div>
+                <div class="buttons">
+                    <!-- <a href="./templates/schedule.html" class="type2">Meeting</a> -->
+                    <a href="./index.html#lecture-cards" class="type2">Lecture</a>
+                </div>
+                <div style="height: 2vw;"></div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- To ensure proper gap between the above and below containers -->
+    <!-- <div> &nbsp;</div> -->
+
+    <a name="lecture-cards"></a>
+    <div class="hero witten" style="background-color:transparent; align-items:center">
+        <div class="circleWitten" id="outside" style="width:100%; align-items:center">
+            <a href="./templates/schedule.html" title="Designed by Roopa Pramodan" style="width:100%"><img src="./static/images/anmPoster.png"
+                    alt="Designed by Roopa Pramodan" style="width:100%"></a>
+        </div>
+    </div>
+    
+    <a name="lecture-cards"></a>
+    <div class="hero witten">
+        <div class="hero-text" style="color: white; vertical-align: top;">
+            <!-- <h1 style="color: rgb(233, 190, 0); font-weight: lighter;"> 2<sup>nd</sup> A. N. Mitra Memorial Lecture</h1> -->
+            <h1 style="color: rgb(233, 190, 0); font-weight: lighter; margin-bottom: 0; padding-bottom: 0;">
+                Pran Nath</h1>
+            <!-- <h1 style="padding-top: 0; font-size: max(3vw, 20px); margin-top: 0; color: white">A. N. Mitra Memorial
+                Lecture Series</h1> -->
+            <p id="about-lecture" style="color: rgb(255, 249, 199);word-wrap: break-word;">Professor Pran Nath will
+                be delivering this Lecture on the topic <em style="font-weight: bold;">"Intertwining Particle Physics
+                    and Cosmology: A view from the bridge"</em> on April 14<sup>th</sup> at 6:30 - 8:00 PM IST (9:00 -
+                10:30 AM,
+                Eastern US).</p>
+            <div class="buttons" id="learn-more-lec-button">
+                <a href="./templates/PranNathLecture.html" style="margin-top: 3vw; color: #ff3864;" class="type2">Learn
+                    More</a>
+                <!-- <a href="/lecture" class="type1">Lecture</a> -->
+            </div>
+
+            <div class="circleWitten" id="inside">
+                <a href="./templates/PranNathLecture.html" title="speaker image"><img src="./static/images/prannath.jpg"
+                        alt="speaker image"></a>
+            </div>
+        </div>
+        <div class="circleWitten" id="outside">
+            <a href="./templates/PranNathLecture.html" title="speaker image"><img src="./static/images/prannath.jpg"
+                    alt="speaker image"></a>
+        </div>
+    </div>
+
+    <div class="hero witten">
+        <div class="hero-text" style="color: white; vertical-align: top;">
+            <!-- <h1 style="color: rgb(233, 190, 0); font-weight: lighter;"> 2<sup>nd</sup> A. N. Mitra Memorial Lecture</h1> -->
+            <h1 style="color: rgb(233, 190, 0); font-weight: lighter; margin-bottom: 0; padding-bottom: 0;">
+                Andrei Linde</h1>
+            <!-- <h1 style="padding-top: 0; font-size: max(3vw, 20px); margin-top: 0; color: white">A. N. Mitra Memorial
+                Lecture Series</h1> -->
+            <p id="about-lecture" style="color: rgb(255, 249, 199);word-wrap: break-word;">This memorial lecture will be
+                delivered by the father of modern inflationary universe theory, the Harald Trap Friis Professor of
+                Physics at Stanford University, Professor Andrei Linde on the topic <em
+                    style="font-weight: bold;">"Reverse engineering of the Universe"</em> on April 15<sup>th</sup> at
+                9:00 AM IST (April 14<sup>th</sup> at 7:30 PM, Pacific Standard Time).</p>
+
+            <div class="buttons" id="learn-more-lec-button">
+                <a href="./templates/Andrei.html" style="margin-top: 3vw; color: #ff3864;" class="type2">Learn More</a>
+                <!-- <a href="/lecture" class="type1">Lecture</a> -->
+            </div>
+
+            <div class="circleWitten" id="inside">
+                <a href="./templates/Andrei.html" title="speaker image"><img src="./static/images/Andrei.jpg"
+                        alt="speaker image"></a>
+            </div>
+        </div>
+        <div class="circleWitten" id="outside">
+            <a href="./templates/Andrei.html" title="speaker image"><img src="./static/images/Andrei.jpg"
+                    alt="speaker image"></a>
+        </div>
+    </div>
+
+    <div class="hero witten">
+        <div class="hero-text" style="color: white; vertical-align: top;">
+            <!-- <h1 style="color: rgb(233, 190, 0); font-weight: lighter;"> 2<sup>nd</sup> A. N. Mitra Memorial Lecture</h1> -->
+            <h1 style="color: rgb(233, 190, 0); font-weight: lighter; margin-bottom: 0; padding-bottom: 0;">
+                Gerardus 't
+                Hooft </h1>
+            <!-- <h1 style="padding-top: 0; font-size: max(3vw, 20px); margin-top: 0; color: white">A. N. Mitra Memorial
+                Lecture Series</h1> -->
+            <p id="about-lecture" style="color: rgb(255, 249, 199);word-wrap: break-word;">This memorial lecture will be
+                delivered by Professor Gerard Hooft (Nobel Laureate [1999]) on the topic <em
+                    style="font-weight: bold;">"From the Standard Model
+                    to a renormalised quantum
+                    theory for black holes (an apt approach to quantize gravity)"</em> on April 15<sup>th</sup> at 5:00
+                - 6:30 PM IST (1:30 - 3:00 PM, Netherlands).</p>
+
+            <div class="buttons" id="learn-more-lec-button">
+                <a href="./templates/GerardHooftLecture.html" style="margin-top: 3vw; color: #ff3864;"
+                    class="type2">Learn More</a>
+                <!-- <a href="/lecture" class="type1">Lecture</a> -->
+            </div>
+
+            <div class="circleWitten" id="inside">
+                <a href="./templates/GerardHooftLecture.html" title="speaker image"><img
+                        src="./static/images/thooft.jpg" alt="speaker image"></a>
+            </div>
+        </div>
+        <div class="circleWitten" id="outside">
+            <a href="./templates/GerardHooftLecture.html" title="speaker image"><img src="./static/images/thooft.jpg"
+                    alt="speaker image"></a>
+        </div>
+    </div>
+
+    <div class="hero witten">
+        <div class="hero-text" style="color: white; vertical-align: top;">
+            <!-- <h1 style="color: rgb(233, 190, 0); font-weight: lighter;"> 2<sup>nd</sup> A. N. Mitra Memorial Lecture</h1> -->
+            <h1 style="color: rgb(233, 190, 0); font-weight: lighter; margin-bottom: 0; padding-bottom: 0;">
+                Robert M. Wald</h1>
+            <!-- <h1 style="padding-top: 0; font-size: max(3vw, 20px); margin-top: 0; color: white">A. N. Mitra Memorial
+                Lecture Series</h1> -->
+            <p id="about-lecture" style="color: rgb(255, 249, 199);word-wrap: break-word;">Professor Robert M. Wald
+                (Dirac Medalist [2025]) will be delivering this Lecture on the topic <em
+                    style="font-weight: bold;">"Black Holes Decohere Quantum
+                    Superpositions"</em> on April 15<sup>th</sup> at 6:30 - 8:00 PM IST (8:00 - 9:30 AM, Chicago US).
+            </p>
+            <div class="buttons" id="learn-more-lec-button">
+                <a href="./templates/RobertWaldLecture.html" style="margin-top: 3vw; color: #ff3864;"
+                    class="type2">Learn
+                    More</a>
+                <!-- <a href="/lecture" class="type1">Lecture</a> -->
+            </div>
+
+            <div class="circleWitten" id="inside">
+                <a href="./templates/RobertWaldLecture.html" title="speaker image"><img src="./static/images/wald.png"
+                        alt="speaker image"></a>
+            </div>
+        </div>
+        <div class="circleWitten" id="outside">
+            <a href="./templates/RobertWaldLecture.html" title="speaker image"><img src="./static/images/wald.png"
+                    alt="speaker image"></a>
+        </div>
+    </div>
+
+
+    <!-- To ensure proper gap between the above and below containers -->
+    <!-- <div> &nbsp;</div> -->
+
+    <div id="Few-Body-Container">
+        <h1 id="Few-Body-Container"
+            style="color: rgb(255, 249, 199); font-weight: lighter; margin-bottom: 0; padding-bottom: 0; text-align: center;">
+            Few-Body Physics </h1>
+        <div id="Few-Body-Physics-Session">
+            <!-- #d0d0d0 -->
+            <div class="hero witten">
+                <div class="hero-text" style="color: white; vertical-align: top;">
+                    <!-- <h1 style="color: rgb(233, 190, 0); font-weight: lighter;"> 2<sup>nd</sup> A. N. Mitra Memorial Lecture</h1> -->
+                    <h1 style="color: rgb(233, 190, 0); font-weight: lighter; margin-bottom: 0; padding-bottom: 0;">
+                        Stanisław Kistryn </h1>
+                    <!-- <h1 style="padding-top: 0; font-size: max(3vw, 20px); margin-top: 0; color: white">A. N. Mitra Memorial
+                        Lecture Series</h1> -->
+                    <p id="about-lecture" style="color: rgb(255, 249, 199);word-wrap: break-word;">This memorial lecture
+                        will be
+                        delivered by Professor Stanisław Kistryn on the topic <em
+                            style="font-weight: bold;">"Investigating Three-Nucleon
+                            System Dynamics via the Deuteron-Proton Breakup"</em> on April 14<sup>th</sup> at 3:00 pm
+                        IST (11:30 AM CEST).</p>
+
+                    <div class="buttons" id="learn-more-lec-button" style="padding: 0;">
+                        <a href="./templates/kistryn.html" style="margin-top: 3vw; color: #ff3864;" class="type2">Learn
+                            More</a>
+                        <!-- <a href="/lecture" class="type1">Lecture</a> -->
+                    </div>
+
+                    <div class="circleWitten" id="inside">
+                        <a href="./templates/kistryn.html" title="speaker image"><img src="./static/images/kistryn.png"
+                                alt="speaker image"></a>
+                    </div>
+                </div>
+                <div class="circleWitten" id="outside">
+                    <a href="./templates/kistryn.html" title="speaker image"><img src="./static/images/kistryn.png"
+                            alt="speaker image"></a>
+                </div>
+            </div>
+
+
+            <div class="hero witten">
+                <div class="hero-text" style="color: white; vertical-align: top;">
+                    <!-- <h1 style="color: rgb(233, 190, 0); font-weight: lighter;"> 2<sup>nd</sup> A. N. Mitra Memorial Lecture</h1> -->
+                    <h1 style="color: rgb(233, 190, 0); font-weight: lighter; margin-bottom: 0; padding-bottom: 0;">
+                        Roman Skibinski </h1>
+                    <!-- <h1 style="padding-top: 0; font-size: max(3vw, 20px); margin-top: 0; color: white">A. N. Mitra Memorial
+                        Lecture Series</h1> -->
+                    <p id="about-lecture" style="color: rgb(255, 249, 199);word-wrap: break-word;">This memorial lecture
+                        will be
+                        delivered by Professor Roman Skibinski on the topic <em style="font-weight: bold;">Current
+                            problems in few-nucleon physics: selected examples</em> on April 14<sup>th</sup> at 4:00 pm
+                        IST (12:30 PM, CEST).</p>
+
+                    <div class="buttons" id="learn-more-lec-button">
+                        <a href="./templates/Skibinski.html" style="margin-top: 3vw; color: #ff3864;"
+                            class="type2">Learn More</a>
+                        <!-- <a href="/lecture" class="type1">Lecture</a> -->
+                    </div>
+
+                    <div class="circleWitten" id="inside">
+                        <a href="./templates/Skibinski.html" title="speaker image"><img
+                                src="./static/images/Skibinski.jpg" alt="speaker image"></a>
+                    </div>
+                </div>
+                <div class="circleWitten" id="outside">
+                    <a href="./templates/Skibinski.html" title="speaker image"><img src="./static/images/Skibinski.jpg"
+                            alt="speaker image"></a>
+                </div>
+            </div>
+
+            <div class="hero witten">
+                <div class="hero-text" style="color: white; vertical-align: top;">
+                    <!-- <h1 style="color: rgb(233, 190, 0); font-weight: lighter;"> 2<sup>nd</sup> A. N. Mitra Memorial Lecture</h1> -->
+                    <h1 style="color: rgb(233, 190, 0); font-weight: lighter; margin-bottom: 0; padding-bottom: 0;">
+                        Alejandro Kievsky </h1>
+                    <!-- <h1 style="padding-top: 0; font-size: max(3vw, 20px); margin-top: 0; color: white">A. N. Mitra Memorial
+                        Lecture Series</h1> -->
+                    <p id="about-lecture" style="color: rgb(255, 249, 199);word-wrap: break-word;">This memorial lecture
+                        will be
+                        delivered by Professor Alejandro Kievsky on the topic <em style="font-weight: bold;">The
+                            three-nucleon parameter</em> on April 14<sup>th</sup> at 5:00 pm IST (1:30 PM CEST).</p>
+
+                    <div class="buttons" id="learn-more-lec-button">
+                        <a href="./templates/Kievsky.html" style="margin-top: 3vw; color: #ff3864;" class="type2">Learn
+                            More</a>
+                        <!-- <a href="/lecture" class="type1">Lecture</a> -->
+                    </div>
+
+                    <div class="circleWitten" id="inside">
+                        <a href="./templates/Kievsky.html" title="speaker image"><img src="./static/images/Kievsky.jpg"
+                                alt="speaker image"></a>
+                    </div>
+                </div>
+                <div class="circleWitten" id="outside">
+                    <a href="./templates/Kievsky.html" title="speaker image"><img src="./static/images/Kievsky.jpg"
+                            alt="speaker image"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Page Three: Join Section and Footer -->
+    <div id="page-three" class="page-section page-three">
+        <!-- Footer -->
+        <footer>
+            <div class="footer-bottom">
+                <p title="Designed by Ayush Ashray Nishad, Rajnish Kumar Jha and Shivam Singh Aswal">In the loving
+                    memory of Professor Asoke Nath Mitra.</p>
+                <!-- email llink -->
+
+                <p style="word-wrap: break-word;">For queries, contact &nbsp;<a href="javascript:void(0);"
+                        style="color: cyan; text-decoration: none; word-wrap: break-word;">
+                        aalok.misra[at]ph[dot]iitr[dot]ac[dot]in</a>.</p>
+                <!-- <div class="footer-bottom-links">
+                    <a href="templates/about.html">About</a>
+                    <a href="templates/schedule.html">Events</a>
+                    <a href="templates/attendees.html">Attendees</a>
+                    <a href="templates/regForm.html">Register</a>
+                </div> -->
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

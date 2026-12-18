@@ -9,7 +9,7 @@
 // Fetch and populate table from Google Sheets
 async function loadParticipants() {
     const spreadsheetId = '1Mj9umsd-U_GgM2eeA1lodPRG999AkykiiPhRxODz-_0';
-    const rangeName = 'A2:G'; // Adjust the range to match your data
+    const rangeName = 'A370:H'; // 2027 rows start after row 369 (end of 2026)
     const apiKey = 'AIzaSyBBJrEbbMahFEH_7tb5qVCMxWcxGSTxLg4'; // Replace with your actual API key
     const url = `https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}/values/${rangeName}?key=${apiKey}`;
 
@@ -20,7 +20,8 @@ async function loadParticipants() {
         console.log('Data loaded:', data);
 
         if (!data.values) {
-            console.error('No data found.');
+            console.log('No 2027 participants registered yet.');
+            updateStats();
             return;
         }
 
@@ -29,18 +30,25 @@ async function loadParticipants() {
 
         data.values.forEach(row => {
             const [date, name, email, position, institute, source, comments] = row;
+            if (!name && !position && !institute) {
+                return;
+            }
+
             const participantRole = position ? position.toLowerCase() : 'other';
 
             const tr = document.createElement('tr');
             tr.setAttribute('data-role', participantRole);
 
-            tr.innerHTML = `
-                <td>${name || 'Unknown'}</td>
-                <td>${position || 'Unknown'}</td>
-                <td>${institute || 'Unknown'}</td>
-            `;
+            const nameTd = document.createElement('td');
+            nameTd.textContent = name || 'Unknown';
+            const positionTd = document.createElement('td');
+            positionTd.textContent = position || 'Unknown';
+            const instituteTd = document.createElement('td');
+            instituteTd.textContent = institute || 'Unknown';
 
-                // <td>${domain || 'Not Specified'}</td>
+            tr.appendChild(nameTd);
+            tr.appendChild(positionTd);
+            tr.appendChild(instituteTd);
 
             tableBody.appendChild(tr);
         });
