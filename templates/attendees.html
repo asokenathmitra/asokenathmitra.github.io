@@ -204,7 +204,7 @@
         // Fetch and populate table from Google Sheets
         async function loadParticipants() {
             const spreadsheetId = '1Mj9umsd-U_GgM2eeA1lodPRG999AkykiiPhRxODz-_0';
-            const rangeName = 'A370:H'; // 2027 rows start after row 369 (end of 2026)
+            const rangeName = 'A372:G'; // 2027 rows (from row 372 onwards)
             const apiKey = 'AIzaSyBBJrEbbMahFEH_7tb5qVCMxWcxGSTxLg4'; // Replace with your actual API key
             const url = `https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}/values/${rangeName}?key=${apiKey}`;
 
